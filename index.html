@@ -887,6 +887,35 @@ h1,.ohead h1,.phero h1,.hero h1,#p-get-involved h1{font-size:clamp(30px,3.4vw,44
  #policy .pa-sym{padding:4px 0 4px 12px}
  #policy .pa-mlbl{font-size:10.5px;margin-bottom:4px}
 }
+
+/* policy alignment: polish */
+#policy .pa-map{background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.008));border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 60px -40px rgba(74,153,229,.35)}
+#policy .pa-cols,#policy .pa-row2{grid-template-columns:minmax(230px,.9fr) minmax(0,1.35fr) 52px minmax(0,1.45fr);padding-right:0}
+#policy .pa-cols{padding-top:0;padding-bottom:0}
+#policy .pa-cols span{padding:12px 0}
+#policy .pa-cols span:last-child{padding:12px 24px;color:var(--teal-2);background:rgba(74,153,229,.08)}
+#policy .pa-row2{position:relative}
+#policy .pa-row2::before{content:"";position:absolute;left:0;top:18%;bottom:18%;width:2px;border-radius:2px;background:var(--teal);opacity:0;transition:opacity .2s}
+#policy .pa-row2:hover::before{opacity:1}
+#policy .pa-row2:hover{background:rgba(74,153,229,.03)}
+#policy .pa-ic{width:36px;height:36px;border-radius:10px;background:linear-gradient(180deg,rgba(74,153,229,.22),rgba(74,153,229,.08));border:1px solid rgba(74,153,229,.3);color:var(--teal-2)}
+#policy .pa-ic svg{width:18px;height:18px}
+#policy .pa-area{padding:16px 14px 16px 0}
+#policy .pa-area h3{font-size:16.5px}
+#policy .pa-tag{display:inline-block;padding:2px 8px;border:1px solid var(--line);border-radius:999px;font-size:10px;letter-spacing:.08em;color:var(--ink-2);background:rgba(255,255,255,.02);margin-bottom:4px}
+#policy .pa-arrow{position:relative}
+#policy .pa-arrow svg{box-sizing:content-box;width:14px;height:14px;padding:7px;border-radius:50%;border:1px solid rgba(74,153,229,.45);background:var(--stage-2);color:var(--teal-2)}
+#policy .pa-sym{border-left:0;padding:16px 24px;background:rgba(74,153,229,.08)}
+#policy .pa-sym p:not(.pa-mlbl){color:var(--ink);font-weight:500}
+#policy .pa-ask p:not(.pa-mlbl){color:var(--ink-2)}
+@media (max-width:1100px){
+ #policy .pa-row2{padding:16px;overflow:hidden}
+ #policy .pa-row2::before{display:none}
+ #policy .pa-sym{margin:4px -16px -16px;padding:14px 16px;border-top:1px solid rgba(74,153,229,.25)}
+}
+#policy .pa-cols span:nth-child(2){padding-left:18px}
+@media (max-width:1100px){#policy .pa-row2{grid-template-columns:1fr;padding:16px}#policy .pa-cols{display:none}#policy .pa-arrow{display:none}#policy .pa-tag{white-space:nowrap}}
+@media (max-width:1100px){#policy .pa-area{padding:0 0 12px}}
 </style>
 <header class="nav">
   <div class="wrap">
