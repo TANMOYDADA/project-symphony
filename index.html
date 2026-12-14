@@ -916,6 +916,10 @@ h1,.ohead h1,.phero h1,.hero h1,#p-get-involved h1{font-size:clamp(30px,3.4vw,44
 #policy .pa-cols span:nth-child(2){padding-left:18px}
 @media (max-width:1100px){#policy .pa-row2{grid-template-columns:1fr;padding:16px}#policy .pa-cols{display:none}#policy .pa-arrow{display:none}#policy .pa-tag{white-space:nowrap}}
 @media (max-width:1100px){#policy .pa-area{padding:0 0 12px}}
+
+/* intro video: always fit one screen */
+#sync .video{width:min(100%,1440px,calc((100vh - 150px) * 16 / 9));width:min(100%,1440px,calc((100svh - 150px) * 16 / 9));max-width:none;margin-inline:auto}
+#sync .video video{object-fit:contain}
 </style>
 <header class="nav">
   <div class="wrap">
