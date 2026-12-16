@@ -959,6 +959,32 @@ h1,.ohead h1,.phero h1,.hero h1,#p-get-involved h1{font-size:clamp(30px,3.4vw,44
 .ben article,.roles article,.vc-card,.ncard,.rc{transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
 .ben article:hover,.roles article:hover,.vc-card:hover,.ncard:hover{transform:translateY(-4px);box-shadow:0 24px 48px -28px rgba(74,153,229,.45)}
 @media (prefers-reduced-motion:reduce){.obg img,.phero.cin .pbg img{animation:none;transform:none}.ohl>*,.ocue{animation:none;opacity:1;transform:none}.phero.cin .wrap>*{opacity:1;transform:none;transition:none}.rvon .rv{opacity:1;transform:none;transition:none}.ben article:hover,.roles article:hover,.vc-card:hover,.ncard:hover{transform:none}}
+/* ===== CEC DRIVES look and feel ===== */
+:root{--line:rgba(255,255,255,.09);--hair:rgba(255,255,255,.08);--hair2:rgba(255,255,255,.16);--card:#0B0E13}
+body{letter-spacing:-.006em}
+h1,h2,h3{font-weight:600!important;letter-spacing:-.03em}
+h3{letter-spacing:-.01em}
+.head h2{font-size:clamp(24px,2.2vw,32px)!important;line-height:1.12}
+.phero.cin h1{font-size:clamp(30px,3.4vw,48px)!important}
+.opening .ohead h1{font-size:clamp(32px,3.6vw,54px)!important}
+.kicker{color:#8EA0B4!important;font-size:11px!important;letter-spacing:.1em!important;font-weight:600!important}
+.head .kicker{display:inline-flex;align-items:center;gap:12px}
+.head .kicker::before{content:"";width:22px;height:1px;background:#5E6E80;flex:none}
+.sub,.head .sub{color:#9AA7B6}
+.btn.solid{background:#F4F6F9!important;color:#05080C!important;border-color:#F4F6F9!important;box-shadow:none!important}
+.btn.solid:hover{background:#fff!important;box-shadow:0 0 0 4px rgba(255,255,255,.08)!important}
+.btn.ghost{background:transparent!important;border-color:rgba(255,255,255,.2)!important;backdrop-filter:none!important}
+.btn.ghost:hover{border-color:rgba(255,255,255,.5)!important}
+.links .btn{background:#F4F6F9!important;color:#05080C!important}
+.links a.on{background:rgba(255,255,255,.08)!important;box-shadow:none!important;color:#fff!important}
+.nav{border-bottom-color:var(--hair)!important;background:rgba(0,0,0,.78)!important}
+.prompt{border-style:solid!important;border-color:var(--hair)!important;background:rgba(255,255,255,.02)!important;color:#AEBACA!important}
+.ben article,.role,.vc-card,.ncard,.dl-item,.ax-card,.gxcount,.gxkey,.gxcard,.oc2 article,.stats,.ax-mod,.pa-map,.vc-tier,.cfimg,.video,.gxmap,.archx,.dsband,.vc-plat,.team article,.funder,.ctarow{border-color:var(--hair)!important;box-shadow:none!important}
+.ben article,.role,.vc-card,.ncard,.dl-item,.ax-card,.gxcount,.gxkey,.gxcard,.oc2 article,.stats{background-color:rgba(255,255,255,.025)!important;background-image:radial-gradient(360px circle at var(--mx,-999px) var(--my,-999px),rgba(255,255,255,.05),transparent 45%)!important}
+.ben article:hover,.role:hover,.vc-card:hover,.ncard:hover,.dl-item:hover,.ax-card:hover,.gxcount:hover,.gxkey:hover,.gxcard:hover,.oc2 article:hover,.stats:hover{transform:translateY(-2px)!important;border-color:var(--hair2)!important;box-shadow:none!important}
+.sprog{height:2px;background:#E8EDF3;opacity:.7}
+section{padding-block:clamp(32px,3.6vw,60px)}
+.head{margin-bottom:clamp(18px,2vw,26px)!important}
 </style>
 <div class="sprog" id="sprog" aria-hidden="true"></div>
 <header class="nav">
@@ -1414,5 +1440,6 @@ if(!reduce&&'IntersectionObserver' in window){
   var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,txt=el.dataset.txt,m=txt.match(/^([^0-9]*)([0-9.,]+)(.*)$/);if(!m)return;var to=parseFloat(m[2].replace(/,/g,'')),dec=(m[2].split('.')[1]||'').length,t0=null;function st(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1400),q=1-Math.pow(1-p,3);el.textContent=m[1]+(to*q).toFixed(dec)+m[3];if(p<1)requestAnimationFrame(st);else el.textContent=txt;}requestAnimationFrame(st);})},{threshold:.6});
   document.querySelectorAll('.kn .stats b').forEach(function(b){var t=b.textContent;if(!/[0-9]/.test(t)||/</.test(t))return;b.dataset.txt=t;cio.observe(b);});
 }
+var CS='.ben article,.role,.vc-card,.ncard,.dl-item,.ax-card,.gxcount,.gxkey,.gxcard,.oc2 article,.stats';document.addEventListener('pointermove',function(e){var c=e.target.closest&&e.target.closest(CS);if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');},{passive:true});
 })();
 </script>
