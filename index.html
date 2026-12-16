@@ -1442,8 +1442,7 @@ if(!reduce&&'IntersectionObserver' in window){
   document.documentElement.classList.add('rvon');
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in2');io.unobserve(e.target);}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
   document.querySelectorAll('.page section:not(.phero):not(.opening) .wrap > *').forEach(function(el){el.classList.add('rv');io.observe(el);});
-  var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,txt=el.dataset.txt,m=txt.match(/^([^0-9]*)([0-9.,]+)(.*)$/);if(!m)return;var to=parseFloat(m[2].replace(/,/g,'')),dec=(m[2].split('.')[1]||'').length,t0=null;function st(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1400),q=1-Math.pow(1-p,3);el.textContent=m[1]+(to*q).toFixed(dec)+m[3];if(p<1)requestAnimationFrame(st);else el.textContent=txt;}requestAnimationFrame(st);})},{threshold:.6});
-  document.querySelectorAll('.kn .stats b').forEach(function(b){var t=b.textContent;if(!/[0-9]/.test(t)||/</.test(t))return;b.dataset.txt=t;cio.observe(b);});
+
 }
 var CS='.ben article,.role,.vc-card,.ncard,.dl-item,.ax-card,.gxcount,.gxkey,.gxcard,.oc2 article,.stats';document.addEventListener('pointermove',function(e){var c=e.target.closest&&e.target.closest(CS);if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');},{passive:true});
 })();
